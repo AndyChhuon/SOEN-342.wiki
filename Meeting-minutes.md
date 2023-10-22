@@ -13,6 +13,7 @@ We will be able to work at the same time to make a cohesive domain model.
 Task distribution for iteration 2:
 Class diagram _(Monika)_
 Based on the domain model make a class diagram, add functions to classes, modify types for functions and attributes, and add association arrows 
+
 Interaction diagram _(Camila & Andy)_
 Sequence diagrams to do:
  - DeploySensor 
