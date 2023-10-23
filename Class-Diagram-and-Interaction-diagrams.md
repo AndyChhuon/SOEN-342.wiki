@@ -11,4 +11,4 @@ For deploy sensors:
 
 For read temperature:
 
-<img width="490" alt="image" src="https://github.com/AndyChhuon/SOEN-342/assets/98287121/be4ba0d2-2f01-4726-9ccc-bb1d17075e1f">
+<img width="700" alt="image" src="https://github.com/AndyChhuon/SOEN-342/assets/98287121/be4ba0d2-2f01-4726-9ccc-bb1d17075e1f">
