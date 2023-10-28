@@ -1,7 +1,7 @@
 Deliverables for iteration 2 due Oct 22, 2023
 
 ### Class diagram
-https://drive.google.com/file/d/1ozrm0IQfE_RsMC0MBsm4nM3LzsxjBjGr/view?usp=sharing
+
 
 ### Interaction diagrams
 
