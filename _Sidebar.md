@@ -1,11 +1,11 @@
 Meeting Minutes
 * [Meeting Minutes](Meeting-minutes) 
 
-Iteration 1
+Iteration 1 - Analysis
 * [Domain Model](Domain-Model)
 
-Iteration 2
+Iteration 1 - Design
 * [Class Diagram and Interaction diagrams](Class-Diagram-and-Interaction-diagrams)
 
-Iteration 3
+Iteration 1 - Implementation & Demo
 * [Implementation](Implementation)
