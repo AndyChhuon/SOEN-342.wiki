@@ -18,3 +18,13 @@ Interaction diagram _(Camila & Andy)_
 Sequence diagrams to do:
  - DeploySensor 
  - ReadTemperature 
+
+## Meeting for 3rd iteration - 27-10-23
+This iteration will include updating our class diagram and the implementation of the project.
+Task distribution: 
+- update class diagram _(Monika)_
+- coding the methods 
+   - checkIfSensorDeployed, checkIfLocationCovered, checkIfLocationUnknown  _(Camila)_
+   - readTemperatureOK  _(Andy)_
+   - deploySensorok  _(Monika)_
+
