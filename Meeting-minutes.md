@@ -25,6 +25,6 @@ Task distribution:
 - update class diagram _(Monika)_
 - coding the methods 
    - checkIfSensorDeployed, checkIfLocationCovered, checkIfLocationUnknown  _(Camila)_
-   - readTemperatureOK  _(Andy)_
+   - readTemperatureOK , readTemperature , deploySensor_(Andy)_
    - deploySensorok  _(Monika)_
 
