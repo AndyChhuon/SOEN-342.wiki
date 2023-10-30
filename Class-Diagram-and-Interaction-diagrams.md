@@ -1,4 +1,4 @@
-Deliverables for iteration 2 due Oct 22, 2023
+Deliverables for iteration 1 - Design due Oct 22, 2023
 
 ### Class diagram
 ![Class Diagram drawio](https://github.com/AndyChhuon/SOEN-342/assets/99571308/108da22d-b623-4ecb-ab25-86880bfeb992)
