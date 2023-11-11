@@ -12,4 +12,3 @@ Iteration 1 - Implementation & Demo
 
 Iteration 2 - Analysis
 * [Domain Model]
-![refine domain model drawio](https://github.com/AndyChhuon/SOEN-342/assets/99571308/b53628a9-56be-4695-a807-81c9f20ff2f3)
