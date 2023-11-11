@@ -12,3 +12,5 @@ Iteration 1 - Implementation & Demo
 
 Iteration 2 - Analysis
 * [refine Domain Model](refine-Domain-Model)
+
+Iteration 2 - Design
