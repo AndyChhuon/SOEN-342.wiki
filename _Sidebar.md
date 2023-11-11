@@ -11,4 +11,3 @@ Iteration 1 - Implementation & Demo
 * [Implementation](Implementation)
 
 Iteration 2 - Analysis
-* [refine Domain Model](Domain-Model)
