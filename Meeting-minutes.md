@@ -37,6 +37,13 @@ To do:
 - Complete formal specifications
 - Refine domain model
 
+## Meeting for 2nd part 2nd iteration - 11-11-23
+For this iteration: 
+
+- Interaction diagrams _(Camila)_
+- Class diagram _(Monika)_
+- OCL specifications _(Andy)_
+
 
 
 
