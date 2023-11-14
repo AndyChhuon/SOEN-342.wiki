@@ -14,4 +14,4 @@ Iteration 2 - Analysis
 * [refine Domain Model](refine-Domain-Model)
 
 Iteration 2 - Design
-* [Iteration 2 Class Diagram](Class-Diagram)
+* [Class Diagram, Interaction Diagrams and OCL specs](Class-Diagram)
