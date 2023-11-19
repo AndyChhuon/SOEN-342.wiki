@@ -44,6 +44,12 @@ For this iteration:
 - Class diagram _(Monika)_
 - OCL specifications _(Andy)_
 
+## Meeting for 3rd part 2nd iteration - 11-18-23
+For this iteration:  
+
+- Updating diagrams, adding functionality to replace sensors _(Monika)_
+- Adding functionality return location/temperature pairs _(Camila)_
+- Review and cleanup code, make video _(Andy)_
 
 
 
