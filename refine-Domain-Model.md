@@ -1,2 +1,4 @@
-![refine Diagram-domain model drawio](https://github.com/AndyChhuon/SOEN-342/assets/99571308/1158ca00-22c8-478b-b4f2-a315fad0f58a)
+
+![Untitled Diagram-refined-Domain Model drawio](https://github.com/AndyChhuon/SOEN-342/assets/99571308/ac9bce77-7746-4387-9a10-8aaab971774c)
+
 
