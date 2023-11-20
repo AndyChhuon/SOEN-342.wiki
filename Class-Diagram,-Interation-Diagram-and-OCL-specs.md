@@ -1,6 +1,5 @@
 ## Class Diagram
-
-![Untitled Diagram-Class Diagram drawio](https://github.com/AndyChhuon/SOEN-342/assets/98287121/5656ad96-c038-4396-b3ac-ec13b082891b)
+![Iteration2-Class Diagram drawio](https://github.com/AndyChhuon/SOEN-342/assets/99571308/53a993f9-829d-4fb3-ab2d-f1e884338e16)
 
 ## Interaction Diagrams
 
