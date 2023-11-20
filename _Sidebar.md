@@ -15,7 +15,8 @@ Iteration 2 - Analysis
 * [Iteration 2‐refined Domain Model](Iteration-2‐refined-Domain-Model)
 
 Iteration 2 - Design
-* [Class Diagram, Interaction Diagrams and OCL specs](Class-Diagram,-Interation-Diagram-and-OCL-specs)
+* [Iteration 2 Class Diagram](Iteration-2-Class-Diagram)
+* [Interaction Diagrams and OCL specs](Interation-Diagram-and-OCL-specs)
 
 Iteration 2 - Implementation & Demo
 * [Implementation & demo iteration 2](Implementation-iteration-2)
